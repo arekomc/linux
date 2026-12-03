@@ -1,0 +1,10 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {},
+    "ghcr.io/devcontainers/features/java:1": { "version": "21" }
+  },
+  "forwardPorts": [6080],
+  "containerEnv": { "VNC_RESOLUTION": "1920x1080x24" },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y libxkbcommon-x11-0 libxcb-cursor0 libgl1 libegl1 libvulkan1 mesa-vulkan-drivers libfontconfig1 libxi6 libxrandr2 dbus-daemon dbus-user-session"
+}
